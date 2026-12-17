@@ -14,7 +14,7 @@
 
         <SearchBar x:Name="searchBar"
                    Placeholder="Search shopping lists"
-                   TextChanged="OnSearchTextChanged" />
+                   />
 
         <CollectionView Grid.Row="1"
                         x:Name="collectionView"

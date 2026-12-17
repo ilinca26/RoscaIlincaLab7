@@ -1,3 +1,6 @@
 <Solution>
-  <Project Path="RoscaIlincaLab7.csproj" />
+  <Project Path="../ShoppingListAPI/ShoppingListAPI.csproj" Id="b21a7e4e-c343-4248-95f8-575f1fdb401e" />
+  <Project Path="RoscaIlincaLab7.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
 </Solution>
